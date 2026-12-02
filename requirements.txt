@@ -1,0 +1,9 @@
+fastapi==0.165.0
+pydantic==2.14.4
+supertonic==1.3.1
+uvicorn==0.55.0
+
+# Pulled in automatically by supertonic; pinned for reproducible installs.
+numpy==2.5.5
+onnxruntime==1.32.0
+soundfile==0.14.0
