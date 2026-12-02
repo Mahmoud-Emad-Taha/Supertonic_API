@@ -7,7 +7,7 @@
 set -e
 cd "$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
-PORT="${PORT:-8021}"
+PORT="${PORT:-8025}"
 PYTHON="${PYTHON:-python3}"
 
 if [ ! -d .venv ]; then
